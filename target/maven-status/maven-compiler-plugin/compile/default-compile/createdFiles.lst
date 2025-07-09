@@ -1,0 +1,4 @@
+Shops\components\VegetableComponent.class
+Shops\enums\Vegetable.class
+pageObjects\FormPage.class
+Shops\pageObjects\HomePage.class
